@@ -64,3 +64,25 @@ footer{padding:18px 5px;color:#70869c;text-align:center;font-size:10px;font-weig
   color: #5de3a5;
   box-shadow: 0 0 14px rgba(45, 210, 139, .09);
 }
+
+
+/* Class A showcase readability improvements */
+.eyebrow {
+  color: #f5c451;
+  font-size: clamp(13px, 2vw, 16px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  line-height: 1.5;
+}
+.group-tile .company-name {
+  color: #ffffff;
+  font-size: 11px;
+  line-height: 1.5;
+  font-weight: 900;
+  letter-spacing: .15px;
+  min-height: 50px;
+  text-shadow: 0 1px 2px rgba(0,0,0,.35);
+}
+.group-tile.done .company-name {
+  color: #e6fff5;
+}
